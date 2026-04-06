@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+*.log
+
+# 模型与输出
+results/
+runs/
+checkpoints/
+outputs/
+records/
+models/*.pth
+models/*.pt
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# 数据
+data/
+dataset/
+datasets/
+images/
+
+# 大文件示例
+report_comparison-full.png
